@@ -2,6 +2,12 @@
 
 Version / 版: `v0.1.0` (2026-07-23) - https://github.com/aon-co-jp/RS-Ops/releases/tag/v0.1.0
 
+## Windows
+
+| File | Size | SHA-256 |
+|---|---|---|
+| [rs-ops-windows-x86_64-setup.exe](https://github.com/aon-co-jp/RS-Ops/releases/download/v0.1.0/rs-ops-windows-x86_64-setup.exe) | 4 MB | 96919ecce1921e78ff7cdf4379ff8b349434fd0cacf61d2eb3810cb683008a10 |
+
 ## Linux
 
 | File | Size | SHA-256 |
