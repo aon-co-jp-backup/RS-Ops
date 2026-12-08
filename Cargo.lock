@@ -1192,6 +1192,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "rjson"
+version = "0.1.0"
+source = "git+https://github.com/aon-co-jp/RJSON#f7cfc622b1b84df770b32fe5c1e0f1cdda3a39f6"
+dependencies = [
+ "serde",
+ "serde_json",
+ "sonic-rs",
+ "thiserror",
+]
+
+[[package]]
 name = "rkyv"
 version = "0.8.18"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1230,7 +1241,7 @@ dependencies = [
  "rand 0.8.7",
  "regex",
  "reqwest",
- "rust-json",
+ "rjson",
  "serde",
  "serde_json",
  "sha2",
@@ -1239,17 +1250,6 @@ dependencies = [
  "tracing",
  "tracing-subscriber",
  "walkdir",
-]
-
-[[package]]
-name = "rust-json"
-version = "0.1.0"
-source = "git+https://github.com/aon-co-jp/RS-JSON#bda907533c8f2264a5e24b7440e18286a6ad351e"
-dependencies = [
- "serde",
- "serde_json",
- "sonic-rs",
- "thiserror",
 ]
 
 [[package]]
